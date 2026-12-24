@@ -19,8 +19,20 @@
         margin-bottom: 2rem;
       }
       .updated {
-        color: #666777
+        color: #666777;
         font-size: 0.9rem;
+      }
+
+      /* Christmas colours: December 1–25 */
+      body.christmas-theme {
+        background-color: green;
+        color: red;
+      }
+
+      body.christmas-theme .updated,
+      body.christmas-theme a,
+      body.christmas-theme a:hover {
+        color: red;
       }
       h2 {
         margin-top: 1.8rem;
@@ -163,6 +175,16 @@
     <p>Inspired by <a href="now.html">Now</a>.</p>
   </footer>
 
+
+  <script>
+    // Use the visitor's local date to apply the Christmas theme each year.
+    const today = new Date();
+    const isChristmasSeason = today.getMonth() === 11 && today.getDate() >= 1 && today.getDate() <= 25;
+
+    if (isChristmasSeason) {
+      document.body.classList.add("christmas-theme");
+    }
+  </script>
 
 </body>
 </html>
