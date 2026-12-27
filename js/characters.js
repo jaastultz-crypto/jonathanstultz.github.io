@@ -2,7 +2,8 @@ const characters = [
     {
         name: "Lilac",
         gender: "Female",
-        personality: "Nerdy ahh heck"
+        personality: "Nerdy ahh heck",
+        age: "15"
     }
 ];
 
