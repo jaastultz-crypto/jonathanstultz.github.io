@@ -1,4 +1,13 @@
 
+const characters = [
+    {
+        name: "Lilac",
+        gender: "Female",
+        personality: "Nerdy ahh heck",
+        age: 15
+    }
+];
+
 const characterList = document.getElementById("character-list");
 
 characters.forEach(character => {
